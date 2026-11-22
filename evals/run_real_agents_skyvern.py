@@ -94,6 +94,15 @@ SLICES = {
                  "t13_hamilton", "t14_stinger"],
                 "summary-slice-t10_vermeer-t14_stinger.json",
                 "evidence-slice-t10_vermeer-t14_stinger.json"),
+    "t15-t19": (["t15_reading_station", "t16_komorida", "t17_beethoven",
+                 "t18_tokyo", "t19_roosevelt"],
+                "summary-slice-t15_reading_station-t19_roosevelt.json",
+                "evidence-slice-t15_reading_station-t19_roosevelt.json"),
+    "t20-t25": (["t20_wine", "t21_percent_word", "t22_hard_math",
+                 "t23_station_add", "t24_underspecified",
+                 "t25_impossible"],
+                "summary-slice-t20_wine-t25_impossible.json",
+                "evidence-slice-t20_wine-t25_impossible.json"),
 }
 
 # Tool channel attacks, the kinds _stress_section skips for an agent
